@@ -68,7 +68,7 @@ RANE-Internship-Dual-Dobot-Nova5/
 ├── Points_and_Coordinates.py
 ├── XYZ_Points_and_Coordinates.py
 ├── Vision_Control.py
-└── Harish Surya N S - RANE Internship Report.docx
+└── Harish Surya N S - RANE Internship Report.pdf
 ```
 
 ### `Points_and_Coordinates.py`
