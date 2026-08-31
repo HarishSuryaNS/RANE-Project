@@ -62,8 +62,9 @@ The system combines **robotics, computer vision, depth sensing, and ROS 2** to e
 This repository contains selected files developed during the internship:
 
 ```text
-RANE-Cobot-Project/
+RANE-Internship-Dual-Dobot-Nova5/
 │
+├── README.md
 ├── Points_and_Coordinates.py
 ├── XYZ_Points_and_Coordinates.py
 ├── Vision_Control.py
@@ -198,13 +199,6 @@ Chennai Institute of Technology
 **Project:** Synchronization and Vision-Guided Control of Two Dobot Nova 5 Collaborative Robots
 
 The Python implementations and internship report included in this repository were developed by **Harish Surya N S** as part of the internship project.
-
----
-
-## 👥 Contributors
-
-* **Harish Surya N S**
-* **Dhanush Raj**
 
 ---
 
